@@ -1,0 +1,7 @@
+<!-- Add relevant entries to android/app/src/main/AndroidManifest.xml after running `flutter create .`.
+Place permission declarations above the <application> element. Confirm current platform requirements before shipping. -->
+<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+<uses-permission android:name="android.permission.CAMERA" />
+<!-- Android 13+ notification permission may be required; add and request at runtime when appropriate. -->
+<uses-permission android:name="android.permission.POST_NOTIFICATIONS" />

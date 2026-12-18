@@ -1,0 +1,7 @@
+<!-- Add usage descriptions inside the actual ios/Runner/Info.plist. -->
+<key>NSLocationWhenInUseUsageDescription</key>
+<string>Location is used only when you tap the current location demo.</string>
+<key>NSCameraUsageDescription</key>
+<string>Camera access lets you take a profile or demo photo.</string>
+<key>NSPhotoLibraryUsageDescription</key>
+<string>Photo library access lets you select an image for the demo.</string>
